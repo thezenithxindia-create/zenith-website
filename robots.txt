@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thezenithxindia-create.github.io/zenith-website/sitemap.xml
